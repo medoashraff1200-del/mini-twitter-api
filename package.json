@@ -1,0 +1,14 @@
+{
+  "name": "mini-twitter-api",
+  "version": "1.0.0",
+  "description": "Mini-Twitter REST API with Express (CSE343 Lab 8)",
+  "main": "server.js",
+  "scripts": {
+    "test": "node test.js",
+    "start": "node server.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.22.3"
+  }
+}
